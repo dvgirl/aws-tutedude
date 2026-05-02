@@ -1,0 +1,121 @@
+ubuntu@ip-172-31-36-251:~$ ls
+coffee-ecommerce-2
+ubuntu@ip-172-31-36-251:~$ mkdir test_dir
+ubuntu@ip-172-31-36-251:~$ cd test_dir
+ubuntu@ip-172-31-36-251:~/test_dir$ touch example.txt
+ubuntu@ip-172-31-36-251:~/test_dir$ ls+
+Command 'ls+' not found, did you mean:
+  command 'lsd' from snap lsd (0.16.0)
+  command 'lsc' from deb livescript (1.6.1+dfsg-3)
+  command 'ls' from deb coreutils (9.4-3ubuntu6.2)
+  command 'lsm' from deb lsm (1.0.4-2)
+  command 'lsh' from deb lsh-client (2.1-14)
+  command 'lsd' from deb lsd (0.23.1-8)
+  command 'lsw' from deb suckless-tools (47-1)
+See 'snap info <snapname>' for additional versions.
+ubuntu@ip-172-31-36-251:~/test_dir$ ls
+example.txt
+ubuntu@ip-172-31-36-251:~/test_dir$ mv example.txt renamed_example.txt
+ubuntu@ip-172-31-36-251:~/test_dir$ ls
+renamed_example.txt
+ubuntu@ip-172-31-36-251:~/test_dir$ cd /
+ubuntu@ip-172-31-36-251:/$ cat /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+games:x:5:60:games:/usr/games:/usr/sbin/nologin
+man:x:6:12:man:/var/cache/man:/usr/sbin/nologin
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+systemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin
+systemd-timesync:x:996:996:systemd Time Synchronization:/:/usr/sbin/nologin
+dhcpcd:x:100:65534:DHCP Client Daemon,,,:/usr/lib/dhcpcd:/bin/false
+messagebus:x:101:101::/nonexistent:/usr/sbin/nologin
+syslog:x:102:102::/nonexistent:/usr/sbin/nologin
+systemd-resolve:x:991:991:systemd Resolver:/:/usr/sbin/nologin
+uuidd:x:103:103::/run/uuidd:/usr/sbin/nologin
+tss:x:104:104:TPM software stack,,,:/var/lib/tpm:/bin/false
+sshd:x:105:65534::/run/sshd:/usr/sbin/nologin
+pollinate:x:106:1::/var/cache/pollinate:/bin/false
+tcpdump:x:107:108::/nonexistent:/usr/sbin/nologin
+landscape:x:108:109::/var/lib/landscape:/usr/sbin/nologin
+fwupd-refresh:x:990:990:Firmware update daemon:/var/lib/fwupd:/usr/sbin/nologin
+polkitd:x:989:989:User for polkitd:/:/usr/sbin/nologin
+ec2-instance-connect:x:109:65534::/nonexistent:/usr/sbin/nologin
+_chrony:x:110:112:Chrony daemon,,,:/var/lib/chrony:/usr/sbin/nologin
+ubuntu:x:1000:1000:Ubuntu:/home/ubuntu:/bin/bash
+ubuntu@ip-172-31-36-251:/$ head -n 5 /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+ubuntu@ip-172-31-36-251:/$ tail -n 5 /etc/passwd
+fwupd-refresh:x:990:990:Firmware update daemon:/var/lib/fwupd:/usr/sbin/nologin
+polkitd:x:989:989:User for polkitd:/:/usr/sbin/nologin
+ec2-instance-connect:x:109:65534::/nonexistent:/usr/sbin/nologin
+_chrony:x:110:112:Chrony daemon,,,:/var/lib/chrony:/usr/sbin/nologin
+ubuntu:x:1000:1000:Ubuntu:/home/ubuntu:/bin/bash
+ubuntu@ip-172-31-36-251:/$ grep "root" /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+ubuntu@ip-172-31-36-251:~$ zip -r test_dir.zip test_dir
+  adding: test_dir/ (stored 0%)
+  adding: test_dir/renamed_example.txt (stored 0%)
+ubuntu@ip-172-31-36-251:~$ ls
+coffee-ecommerce-2  test_dir  test_dir.zip
+ubuntu@ip-172-31-36-251:~$ unzip test_dir.zip -d unzipped_dir
+Archive:  test_dir.zip
+   creating: unzipped_dir/test_dir/
+ extracting: unzipped_dir/test_dir/renamed_example.txt
+ubuntu@ip-172-31-36-251:~$ ls
+coffee-ecommerce-2  test_dir  test_dir.zip  unzipped_dir
+ubuntu@ip-172-31-36-251:~$
+ubuntu@ip-172-31-36-251:~$ wget https://www.logo.wine/a/logo/Amazon_Web_Services/Amazon_Web_Services-Logo.wine.svg
+--2026-05-02 18:13:11--  https://www.logo.wine/a/logo/Amazon_Web_Services/Amazon_Web_Services-Logo.wine.svg
+Resolving www.logo.wine (www.logo.wine)... 172.67.207.50, 104.21.77.112, 2606:4700:3031::6815:4d70, ...
+Connecting to www.logo.wine (www.logo.wine)|172.67.207.50|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [image/svg+xml]
+Saving to: ‘Amazon_Web_Services-Logo.wine.svg’
+
+Amazon_Web_Services-Logo.wine.svg             [ <=>                                                                                  ]   2.95K  --.-KB/s    in 0s
+
+2026-05-02 18:13:11 (44.8 MB/s) - ‘Amazon_Web_Services-Logo.wine.svg’ saved [3022]
+
+ubuntu@ip-172-31-36-251:~$ ls
+Amazon_Web_Services-Logo.wine.svg  coffee-ecommerce-2  test_dir  test_dir.zip  unzipped_dir
+ubuntu@ip-172-31-36-251:~$
+Amazon_Web_Services-Logo.wine.svg  coffee-ecommerce-2  secure.txt  test_dir  test_dir.zip  unzipped_dir
+ubuntu@ip-172-31-36-251:~$ ls -l
+total 20
+-rw-rw-r-- 1 ubuntu ubuntu 3022 Dec 15  2019 Amazon_Web_Services-Logo.wine.svg
+drwxrwxr-x 5 ubuntu ubuntu 4096 Apr 21 17:50 coffee-ecommerce-2
+-rw-rw-r-- 1 ubuntu ubuntu    0 May  2 18:14 secure.txt
+drwxrwxr-x 2 ubuntu ubuntu 4096 May  2 17:58 test_dir
+-rw-rw-r-- 1 ubuntu ubuntu  352 May  2 18:10 test_dir.zip
+drwxrwxr-x 3 ubuntu ubuntu 4096 May  2 18:10 unzipped_dir
+ubuntu@ip-172-31-36-251:~$ chmod 444 secure.txt
+ubuntu@ip-172-31-36-251:~$ ls -l
+total 20
+-rw-rw-r-- 1 ubuntu ubuntu 3022 Dec 15  2019 Amazon_Web_Services-Logo.wine.svg
+drwxrwxr-x 5 ubuntu ubuntu 4096 Apr 21 17:50 coffee-ecommerce-2
+-r--r--r-- 1 ubuntu ubuntu    0 May  2 18:14 secure.txt
+drwxrwxr-x 2 ubuntu ubuntu 4096 May  2 17:58 test_dir
+-rw-rw-r-- 1 ubuntu ubuntu  352 May  2 18:10 test_dir.zip
+drwxrwxr-x 3 ubuntu ubuntu 4096 May  2 18:10 unzipped_dir
+ubuntu@ip-172-31-36-251:~$
+ubuntu@ip-172-31-36-251:~$ export MY_VAR="Hello, Linux!"
+ubuntu@ip-172-31-36-251:~$ echo $MY_VAR
+Hello, Linux!
+ubuntu@ip-172-31-36-251:~$
